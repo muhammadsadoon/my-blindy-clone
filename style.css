@@ -1,0 +1,69 @@
+body{
+    background-color: #F2F2F2;
+}
+.bg-pink{
+    background: #FF5349;
+}
+.text-pink{
+    color: #FF5349;
+}
+.min-vh-50 {
+    min-height: 50vh;
+}
+.min-vh-75 {
+    min-height: 75vh;
+}
+.set-size-responsive{
+    height: 160%;
+    width: 350px;
+    position: absolute;
+    top: -10%;
+}
+.set-size-responsive-2{
+    width: 450px;
+    height: 500px;
+}
+.defualt-fixed-layout{
+    max-width: 1250px;
+}
+.after-shadow{
+    position: relative;
+}
+.after-shadow::before{
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    background-image: linear-gradient(to bottom, transparent, #F2F2F2);
+
+}
+.footer-image{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footer-image img{
+    position: relative;
+    top: 50px;
+}
+@media (max-width: 992px) {
+    .set-size-responsive{
+        position: relative;
+        height: 450px;
+        width: 270px;
+    }
+}
+@media (max-width: 450px) {
+    .set-size-responsive{
+        top: 0%;
+        height: 450px;
+        width: 270px;
+        position: relative;
+    }
+    .set-size-responsive-2{
+        height: 250px;
+        width: 250px;
+    }
+}
